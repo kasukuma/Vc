@@ -1,0 +1,7 @@
+# Python/FastAPI service dependencies. Bare Server runs separately from the
+# bare-server/ Node.js service; neither service requires Docker or a local WASM build.
+fastapi==0.141.1
+uvicorn==0.52.4
+httpx==0.28.1
+websockets==17.1
+curl_cffi==0.16.2
